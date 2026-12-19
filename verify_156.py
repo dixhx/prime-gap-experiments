@@ -386,6 +386,8 @@ def quadrature(w,fees,order,tilt,cut):
 
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Use Python without -O')
+    if len(sys.argv)<2:
+        raise SystemExit('Usage: python verify_156.py <ancillary-zip> [--quad]')
     rows=setup(sys.argv[1])
     patterns()
     main,price,saved=recombine(sys.argv[1])

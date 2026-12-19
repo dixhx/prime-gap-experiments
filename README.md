@@ -23,6 +23,18 @@ Refinements of Local Estimates for Bounded Prime Gaps
 - prime_gap_156.pdf：数学推导与实验报告
 - verify_156.py：Python数值验证程序
 
+## 复现
+
+脚本所需的 ancillary 数据包不包含在本仓库中。请打开 [原稿页面](https://jihaoliu.org/abs/2612.0029v6/)，下载其 **Ancillary files**，并将原始压缩包保存为 `prime-gaps-156-verification.zip`，放在 `verify_156.py` 同一目录。
+
+使用 Python 3.12（脚本声明支持 Python 3.10 及以上版本）运行标准检查：
+
+```sh
+python verify_156.py prime-gaps-156-verification.zip
+```
+
+标准检查仅使用 Python 标准库。可选的 `--quad` 数值交叉检查还需要安装 NumPy 和 SciPy；该浮点近似不是严格证明。运行前请保留脚本中的断言检查。
+
 ## 研究声明
 
 本项目由ChatGPT辅助完成，属于探索性数学实验。
